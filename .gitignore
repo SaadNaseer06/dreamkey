@@ -1,0 +1,10 @@
+# local test screenshots and tooling output
+.taste-skill/
+node_modules/
+
+# personal editor / assistant settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
